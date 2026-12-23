@@ -34,6 +34,8 @@
 		"@sveltejs/adapter-node": "^5.5.4",
 		"axios": "^1.15.1",
 		"better-sqlite3": "^12.8.0",
+		"discord-api-types": "^0.38.64",
+		"discord-component-builder": "^1.2.2",
 		"duckylib": "^0.1.23"
 	}
 }

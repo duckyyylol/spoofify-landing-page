@@ -13,6 +13,7 @@
 <svelte:head>
 	<link rel="icon" href={favicon} />
 	<title>Spoofify Home</title>
+	<link rel="discord:component-embed" type="application/json" href="{page.url.protocol}//{page.url.hostname}/api/metadata"/>
 </svelte:head>
 
 <Website options={{ theme: getTheme() }}>
